@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Utpal Kumar, Computer Science and Engineering student.">
+    <title>Utpal Kumar | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">UK</span>
+                <span>Utpal Kumar</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-Data</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">COMPUTER SCIENCE &amp; ENGINEERING STUDENT</p>
+                    <h1>Hello, I'm <span>Utpal Kumar.</span></h1>
+                    <p class="hero-lead">
+                        A curious engineering student who enjoys coding, learning new technologies
+                        and building useful solutions.
+                    </p>
+                    <p class="muted hero-study">
+                        Pursuing B.E. in Computer Science and Engineering at Bangalore Institute
+                        of Technology, Bengaluru.
+                    </p>
+
+                    <div class="button-row">
+                        <a class="btn" href="resume.html">View My Resume <span aria-hidden="true">→</span></a>
+                        <a class="btn btn-outline" href="contact.html">Contact Me</a>
+                    </div>
+
+                    <div class="hero-facts">
+                        <div>
+                            <span class="fact-label">CURRENT CGPA</span>
+                            <strong>9.38</strong>
+                        </div>
+                        <div>
+                            <span class="fact-label">LOCATION</span>
+                            <strong>Bengaluru, India</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student photograph positioned in the upper-right of the home hero. -->
+                <div class="hero-visual" aria-label="Student photograph">
+                    <div class="portrait-orbit" aria-hidden="true"></div>
+                    <div class="portrait-decoration decoration-one"></div>
+                    <div class="portrait-decoration decoration-two"></div>
+
+                    <div class="portrait-frame">
+                        <img
+                            class="student-photo"
+                            src="images/student-coder.png"
+                            alt="Student working on a laptop in a technology workspace"
+                            loading="eager"
+                            decoding="async"
+                            fetchpriority="high"
+                        >
+                    </div>
+
+                    <div class="photo-caption">
+                        <span class="caption-dot"></span>
+                        <span>Learning · Building · Growing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2>Learning today, building for tomorrow.</h2>
+                    <p class="muted">
+                        I am interested in software development and continuously improving my
+                        problem-solving and technical skills.
+                    </p>
+                </div>
+
+                <div class="card-grid three">
+                    <article class="info-card">
+                        <div class="card-icon">&lt;/&gt;</div>
+                        <h3>Technical Skills</h3>
+                        <p>C, C++, Java, HTML, CSS, JavaScript, Node.js, Express.js and MongoDB.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="card-icon">✦</div>
+                        <h3>Project Work</h3>
+                        <p>RaktSetu and GuardianGrid — projects focused on practical, technology-driven solutions.</p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="card-icon">↗</div>
+                        <h3>Interests</h3>
+                        <p>Coding, reading and playing cricket. I enjoy exploring new technology.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft">
+            <div class="container split">
+                <div>
+                    <p class="eyebrow">CAREER OBJECTIVE</p>
+                    <h2>Building strong foundations in technology.</h2>
+                </div>
+                <p class="muted">
+                    To apply my computer science knowledge, strengthen my software development
+                    skills and contribute to meaningful projects while learning from real-world
+                    challenges.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Utpal Kumar · Bangalore Institute of Technology</p>
+            <div class="footer-links">
+                <a href="https://github.com/UtpalKumar-18" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/utpal-kumar-2359b5379" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
